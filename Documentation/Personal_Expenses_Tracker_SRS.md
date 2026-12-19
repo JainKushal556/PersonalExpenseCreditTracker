@@ -16,9 +16,9 @@ The system allows users to record expenses, manage lending and borrowing using a
 
 ### 1️⃣ Login and Register
 - **a. Name:** *(Required for creating user profile)*
-- **b. Email:** *(Used for secure login and account recovery)*
+- **b. Email:** *(Used for login and account recovery)*
 - **c. Phone number:** *(Used for alternate contact details)*
-- **d. Password:** *(Securely stored for authentication)*
+- **d. Password:** *(Stored for authentication; note that the current academic SQL procedures store and compare passwords directly without hashing — use dummy data only)*
 - **e. Profile Photo:** *(Optional image upload for the user's dashboard)*
 
 ### 2️⃣ Aside (Navigation Menu)
@@ -145,8 +145,8 @@ The system allows users to record expenses, manage lending and borrowing using a
   - **iii.** Edit Email *(Update registered email)*
   - **iv.** Edit Phone number *(Update contact number)*
 - **d. Change Password:** *(Requires old password validation)*
-- **e. Logout:** *(Ends the current session securely)*
+- **e. Logout:** *(Ends the current user session)*
 
 ---
 
-> 💡 **Development Note:** Future version 2.0 will include features like editing old records and advanced monthly notifications. Version 1.0 strictly follows the above flow based on the current database architecture.
+> 💡 **Scope Note:** This document describes the academic v1.0 requirements. Future enhancements are not scheduled or committed here.

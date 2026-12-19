@@ -80,22 +80,22 @@ When building a new module, you should follow this structural checklist and look
 ### **Step 2: Create the DAL Class**
 * **Responsibility**: Houses properties matching the database fields, constructs `SqlConnection`/`SqlCommand`, maps parameters, opens the connection, executes `ExecuteNonQuery`, and handles database exceptions.
 * **Where to create**: Put it in `DALayer/NewModule/` directory.
-* **Code Reference**: Open and read [LentDAL.cs](file:///e:/Dekstop%20Application/PersonalExpenseCreditTracker/WinFormsApp/PersonalExpenseCreditTracker/DALayer/Lent/LentDAL.cs) to see how to implement this layer.
+* **Code Reference**: Open and read [LentDAL.cs](../WinFormsApp/PersonalExpenseCreditTracker/DALayer/Lent/LentDAL.cs) to see how to implement this layer.
 
 ### **Step 3: Create the BLL Class & Add Validation Rules**
 * **Responsibility**: Declares properties matching the inputs, instantiates the DAL class, sequentially calls `CommonValidator` functions, maps properties to the DAL class, and runs the save command.
 * **Where to create**: Put it in `BLLayer/NewModule/` directory.
-* **Code Reference**: Open and read [LentBLL.cs](file:///e:/Dekstop%20Application/PersonalExpenseCreditTracker/WinFormsApp/PersonalExpenseCreditTracker/BLLayer/Lent/LentBLL.cs) to see how validations are evaluated and how the BLL routes data to the DAL.
+* **Code Reference**: Open and read [LentBLL.cs](../WinFormsApp/PersonalExpenseCreditTracker/BLLayer/Lent/LentBLL.cs) to see how validations are evaluated and how the BLL routes data to the DAL.
 
 ### **Step 4: Create the UI Model Class**
 * **Responsibility**: Declares the properties, holds the BLL instance, sets BLL properties, and delegates execution to BLL validation.
 * **Where to create**: Put it in `PersonalExpenseCreditTracker/Modules/NewModule/` folder.
-* **Code Reference**: Open and read [LentUi.cs](file:///e:/Dekstop%20Application/PersonalExpenseCreditTracker/WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/Modules/Lent/LentUi.cs) to see how properties are set up and mapped.
+* **Code Reference**: Open and read [LentUi.cs](../WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/Modules/Lent/LentUi.cs) to see how properties are set up and mapped.
 
 ### **Step 5: Setup the Form (Add/Edit UI Form)**
 * **Responsibility**: Declares the form controls, binds standard list data (ComboBoxes) on Load using common UI helper functions, clears the `ErrorProvider` on clicking Save, copies control text values into the UI Model (checking for placeholders), runs the save method, and switches on the result code to show errors using `ErrorHelper`.
 * **Where to create**: Put it in `PersonalExpenseCreditTracker/Modules/NewModule/` folder.
-* **Code Reference**: Open and read [AddLentControls.cs](file:///e:/Dekstop%20Application/PersonalExpenseCreditTracker/WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/Modules/Lent/AddLentControls.cs) to see the Save button click event handler (`btnLentAddSave_Click`) and how UI validation cases are handled.
+* **Code Reference**: Open and read [AddLentControls.cs](../WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/Modules/Lent/AddLentControls.cs) to see the Save button click event handler (`btnLentAddSave_Click`) and how UI validation cases are handled.
 
 ---
 
@@ -104,15 +104,17 @@ When building a new module, you should follow this structural checklist and look
 When creating other modules (like Expense, Borrow, Note, etc.), you will need custom checks and UI tooltips. Here is the process:
 
 ### **Part A: Add the Validation Result Enum**
-1. Open the file [CommonValidator.cs](file:///e:/Dekstop%20Application/PersonalExpenseCreditTracker/WinFormsApp/PersonalExpenseCreditTracker/BLLayer/Common/CommonValidator.cs).
+1. Open the file [CommonValidator.cs](../WinFormsApp/PersonalExpenseCreditTracker/BLLayer/Common/CommonValidator.cs).
 2. Inside the `public enum ValidationResult`, add your new validation error identifiers (e.g. `TitleEmpty`, `ContentEmpty`, `CategoryInvalid`).
 3. Inside the `CommonValidator` class, add any general-purpose static helper validation functions if needed (e.g., checks for length, null references, or numeric ranges).
 
 ### **Part B: Map to UI Error Messages**
-1. Open the file [ErrorHelper.cs](file:///e:/Dekstop%20Application/PersonalExpenseCreditTracker/WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/Common/ErrorHelper.cs).
+1. Open the file [ErrorHelper.cs](../WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/Common/ErrorHelper.cs).
 2. Inside the `ShowValidationError` method overloads (one for `TextBox` and one for `ComboBox`), add your new `ValidationResult` case blocks.
 3. For each case:
    * Call `errorProvider.SetError(control, "Your custom user-friendly error message here.")`.
    * Call `control.Focus()` to focus on the input field with the invalid data.
 
-By referencing the files inside the repository and following this blueprint, you can develop robust validation and data routing for any new module.
+By referencing the files inside the repository and following this blueprint, you can develop validation and data routing for any new module.
+
+For the **Lent repayment workflow** (partial or full return recorded in one SQL transaction), see [PayLentReturnAmountControls.cs](../WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/Modules/Lent/PayLentReturnAmountControls.cs) and [✔️spReturnLentByReturnAmount.sql](../Database/Procedures/Lent/✔️spReturnLentByReturnAmount.sql).

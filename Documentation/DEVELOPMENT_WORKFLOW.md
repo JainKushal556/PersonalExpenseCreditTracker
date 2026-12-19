@@ -30,13 +30,13 @@ Always pull latest code before working.
 Open SSMS and run:
 
 ```text
-Database/Master/initial_db.sql
+Database/Master/✔️InitialDB.sql
 ```
 
 This creates the database:
 
 ```text
-PersonalExpenseCreditTracker
+dbPersonalExpenseCreditTracker
 ```
 
 ---
@@ -48,7 +48,7 @@ PersonalExpenseCreditTracker
 Path:
 
 ```text
-Database/Schema/
+Database/✔️Schema/
 ```
 
 Purpose:
@@ -69,7 +69,7 @@ borrow.sql
 Path:
 
 ```text
-Database/SeedData/
+Database/✔️SeedData/
 ```
 
 Purpose:
@@ -192,7 +192,7 @@ Example commit messages:
 
 Project Manager handles:
 - Database Integration
-- master_schema.sql
+- `Database/Master/✔️MasterSchema.sql`
 - Foreign Key Validation
 - Final Testing
 - GitHub Management
