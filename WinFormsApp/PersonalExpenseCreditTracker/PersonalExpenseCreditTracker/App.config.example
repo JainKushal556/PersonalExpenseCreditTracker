@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <connectionStrings>
+    <add name="DBCS"
+         connectionString="data source=YOUR_SERVER_NAME;database=dbPersonalExpenseCreditTracker;Integrated security=SSPI"
+         providerName="System.Data.SqlClient"/>
+  </connectionStrings>
+</configuration>

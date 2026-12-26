@@ -143,16 +143,16 @@ GO
 
 INSERT INTO tblUserContact (UserID, Email, PhoneNumber)
 VALUES
-(1, 'sujitkar@gmail.com', '7047104672'),
-(2, 'kushaljain@gmail.com', '7679673882'),
-(3, 'debojyoti@gmail.com', '9382332862'),
-(4, 'arindam@gmail.com', '7407528941'),
-(5, 'deepjyoti@gmail.com', '9679786764'),
-(6, 'arpitajana@gmail.com', '8637574895'),
-(7, 'sampriti@gmail.com', '9832790186'),
-(8, 'rahuldas@gmail.com', '9547890123'),
-(9, 'priyasharma@gmail.com', '8446789012'),
-(10, 'anikpaul@gmail.com', '9345678901');
+(1, 'user1@example.com', '9000000001'),
+(2, 'user2@example.com', '9000000002'),
+(3, 'user3@example.com', '9000000003'),
+(4, 'user4@example.com', '9000000004'),
+(5, 'user5@example.com', '9000000005'),
+(6, 'user6@example.com', '9000000006'),
+(7, 'user7@example.com', '9000000007'),
+(8, 'user8@example.com', '9000000008'),
+(9, 'user9@example.com', '9000000009'),
+(10, 'user10@example.com', '9000000010');
 GO
 
 INSERT INTO tblUserAuthentication (UserID, Password, Active)
@@ -315,11 +315,11 @@ GO
 
 INSERT INTO tblUserContact (UserID, Email, PhoneNumber)
 VALUES
-(11, 'ritwik.ghosh@gmail.com', '9000000011'),
-(12, 'moumita.dey@gmail.com', '9000000012'),
-(13, 'sayan.mondal@gmail.com', '9000000013'),
-(14, 'tania.biswas@gmail.com', '9000000014'),
-(15, 'subham.nandi@gmail.com', '9000000015');
+(11, 'user11@example.com', '9000000011'),
+(12, 'user12@example.com', '9000000012'),
+(13, 'user13@example.com', '9000000013'),
+(14, 'user14@example.com', '9000000014'),
+(15, 'user15@example.com', '9000000015');
 GO
 
 INSERT INTO tblUserAuthentication (UserID, Password, Active)

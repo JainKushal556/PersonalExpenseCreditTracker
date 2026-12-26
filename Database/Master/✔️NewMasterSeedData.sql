@@ -111,11 +111,11 @@ GO
 -- User Contact
 INSERT INTO tblUserContact (UserID, Email, PhoneNumber)
 VALUES
-(1, 'ram143@gmail.com',          '9876543210'),
-(2, 'sharmarahul123@gmail.com',  '9823456789'),
-(3, 'priya4556@gmail.com',       '9712345678'),
-(4, 'verma2005@gmail.com',       '9634567890'),
-(5, 'sneharoy1@gmail.com',       '9587654321');
+(1, 'user1@example.com', '9000000001'),
+(2, 'user2@example.com', '9000000002'),
+(3, 'user3@example.com', '9000000003'),
+(4, 'user4@example.com', '9000000004'),
+(5, 'user5@example.com', '9000000005');
 GO
 
 -- User Authentication (User 5 Active for testing)
