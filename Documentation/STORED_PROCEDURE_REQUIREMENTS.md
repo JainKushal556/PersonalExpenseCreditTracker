@@ -10,7 +10,7 @@
 
 ## SRS Reference
 
-:contentReference[oaicite:0]{index=0}
+See [Personal_Expenses_Tracker_SRS.md](Personal_Expenses_Tracker_SRS.md).
 
 ## ðŸ“„ SRS Addendums (Updated)
 
@@ -2523,13 +2523,15 @@ The first version will include borrow return reminders, lent return reminders, a
 
 - `tblTask`
 
-## 🏁 FINAL TOTAL PROCEDURES
+## 🏁 FINAL TOTAL PROCEDURES (Historical Planning Snapshot)
 
-**Total Procedures:**
+> **Note:** The counts and item ranges below are a **historical planning snapshot**, not the current procedure inventory. For the current stored procedure scripts, see [Database/Procedures/](../Database/Procedures/) and [✔️MasterStoredProcedures.sql](../Database/Master/✔️MasterStoredProcedures.sql).
+
+**Historical Planned Count (Snapshot):**
 
 - 83
 
-**Recent Additions (11 new procedures):**
+**Historical Additions Listed During Planning (ranges reflect the draft numbering above):**
 
 - 34A. spFilterLentByStatus
 - 20A. spFilterExpenseByAmountRange

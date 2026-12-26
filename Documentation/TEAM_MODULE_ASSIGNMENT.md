@@ -1,6 +1,8 @@
 # 👥 TEAM MODULE ASSIGNMENT
 
 > Personal Expense Credit Tracker Database Project
+>
+> **Note:** This file reflects the initial planning assignments. Table names below use earlier planning names; see [✔️MasterSchema.sql](../Database/Master/✔️MasterSchema.sql) for the final `tbl*` table names (including `tblPersons`, `tblGender`, and `tblNoteColor`).
 
 ---
 
@@ -114,14 +116,13 @@
 
 # 🔵 PROJECT MANAGER RESPONSIBILITIES
 
-- Database Integration
-- master_schema.sql Management
-- Foreign Key Validation
-- SQL Script Review
+Kushal Jain served as Project Manager. The team planned the project together and built the modules collaboratively. Kushal coordinated task allocation and how the team worked, made final project decisions after team discussion, and led the final integration. He also contributed to database schema design and stored procedures.
+
+- Database Integration & `Database/Master/✔️MasterSchema.sql` management
+- Foreign Key Validation & SQL Script Review
 - GitHub Repository Management
-- Final Testing
+- Final Integration & Team Coordination
 - Sample Data Validation
-- Team Coordination
 
 ---
 

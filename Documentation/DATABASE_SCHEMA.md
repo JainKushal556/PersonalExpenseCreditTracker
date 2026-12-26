@@ -1,6 +1,8 @@
 # 💾 PERSONAL EXPENSE CREDIT TRACKER DATABASE
 
 > Structured Database Documentation for WinForms + SQL Server Project
+>
+> **Note:** This document covers **20 of the 22 tables** defined in [✔️MasterSchema.sql](../Database/Master/✔️MasterSchema.sql). `tblGender` and `tblNoteColor` exist in the SQL schema scripts and are not yet documented below; treat the SQL files as the source of truth for exact column definitions and constraints.
 
 ---
 

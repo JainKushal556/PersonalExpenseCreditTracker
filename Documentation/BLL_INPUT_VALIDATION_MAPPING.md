@@ -1,8 +1,10 @@
 # BLL & DAL Input Validation Mapping Document
 
-This document maps all **85 Microsoft SQL Server Stored Procedures** in the `Personal Expense Credit Tracker` system to their corresponding **UI screen elements, user click triggers, and Business Logic Layer (BLL) validation rules**.
+This document maps a **90-procedure planning subset** (out of **117** stored procedure scripts currently in `Database/Procedures/`) for the `Personal Expense Credit Tracker` system to their corresponding **UI screen elements, user click triggers, and Business Logic Layer (BLL) validation rules**.
 
-The BLL acts as a gatekeeper between the User Interface (UI) and the Data Access Layer (DAL), ensuring no invalid, incomplete, or corrupted data is sent to the database.
+> **Note:** Treat the C# and SQL source code as the source of truth. Some trigger controls, parameters, and validation descriptions below reflect earlier planning (for example, `spGetUpcomingTaskReminders` uses a 7-day window in SQL rather than 24–48 hours, and `spReturnLentByReturnAmount` is triggered via `PayLentReturnAmountControls.cs` without passing `@ReturnDate`).
+
+The BLL checks inputs between the User Interface (UI) and the Data Access Layer (DAL) before calling the DAL.
 
 ---
 

@@ -13,12 +13,14 @@
 | `✔️` | **ALL OKAY:** Everything is perfect for the project, fully approved. |
 | `[MISSING]` | Requirement exists but procedure file is not created yet. |
 
-## Overall Summary
+## Overall Summary (Allotted Subset)
+
+> **Note:** This report tracks the **100-procedure allotted subset** (32 Team A + 37 Team B + 31 Team C). The `Database/Procedures/` folder currently contains **117** stored procedure scripts (17 additional scripts are outside this tracking table).
 
 | Status | Count |
 | ------ | ----: |
-| Total Allotted Procedures | 100 |
-| Total Procedures Found | 100 |
+| Total Allotted Procedures (Subset) | 100 |
+| Total Procedures Found (in Subset) | 100 |
 | `✔️` (All Okay) | 100 |
 | `✅` (Pending Review) | 0 |
 | `❌` (Fix Needed) | 0 |
