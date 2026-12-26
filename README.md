@@ -106,7 +106,7 @@ WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker.sln
 
 ### 3. Configure Local SQL Server (`App.config`)
 
-Before running any database setup script, update the **`DBCS`** connection string in:
+Before running any database setup script, copy [App.config.example](WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/App.config.example) to `App.config` in the same folder, then update the **`DBCS`** connection string in:
 
 ```text
 WinFormsApp/PersonalExpenseCreditTracker/PersonalExpenseCreditTracker/App.config
@@ -170,7 +170,7 @@ PersonalExpenseCreditTracker/
 │   │   └── sync_db.ps1                    # Local demo DB setup script
 │   ├── Procedures/                        # 117 individual SP scripts by module
 │   ├── ✔️Schema/                          # 22 individual table scripts
-│   └── ✔️SeedData/                        # 23 individual seed scripts
+│   └── ✔️SeedData/                        # 22 individual seed scripts
 ├── Documentation/
 │   ├── BLL_INPUT_VALIDATION_MAPPING.md    # Subset mapping (90 SPs) & planning rules
 │   ├── DATABASE_SCHEMA.md                 # Table dictionary (20 of 22 tables)
